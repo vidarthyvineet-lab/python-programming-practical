@@ -1,0 +1,38 @@
+{
+    "P101": {
+        "name": "Notebook",
+        "price": 60.0,
+        "stock": 25,
+        "category": "Stationery"
+    },
+    "P102": {
+        "name": "Pen Pack",
+        "price": 40.0,
+        "stock": 30,
+        "category": "Stationery"
+    },
+    "P201": {
+        "name": "Water Bottle",
+        "price": 180.0,
+        "stock": 12,
+        "category": "Accessories"
+    },
+    "P301": {
+        "name": "USB Drive",
+        "price": 550.0,
+        "stock": 8,
+        "category": "Electronics"
+    },
+    "P302": {
+        "name": "Mouse",
+        "price": 420.0,
+        "stock": 10,
+        "category": "Electronics"
+    },
+    "P401": {
+        "name": "Coffee Mug",
+        "price": 250.0,
+        "stock": 15,
+        "category": "Home"
+    }
+}

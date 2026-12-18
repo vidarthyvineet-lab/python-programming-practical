@@ -1,0 +1,33 @@
+
+--- RETAIL INVENTORY & BILLING ---
+1. View inventory  2. Add item  3. View cart  4. Checkout  0. Exit
+Choose: Enter product code: Quantity: Added 2 x USB Drive to cart.
+
+--- RETAIL INVENTORY & BILLING ---
+1. View inventory  2. Add item  3. View cart  4. Checkout  0. Exit
+Choose: Customer name: ==========================================================
+                 VINEET'S RETAIL STORE
+==========================================================
+Invoice No : INV-20261218-121104
+Customer   : Vineet Vidyarthi
+Date/Time  : 18-12-2026 12:11:04
+----------------------------------------------------------
+Item                    Qty     Price       Amount
+----------------------------------------------------------
+USB Drive                 2    550.00      1100.00
+----------------------------------------------------------
+Subtotal:                         Rs.   1100.00
+Discount (5%):                  -Rs.    55.00
+GST (5%):                        Rs.     52.25
+GRAND TOTAL:                      Rs.   1097.25
+----------------------------------------------------------
+Purchased categories: Electronics
+Promotional categories matched: Electronics
+Thank you for shopping!
+==========================================================
+Rounded payment amount (math.ceil): Rs. 1098
+Invoice saved to: invoice.txt
+
+--- RETAIL INVENTORY & BILLING ---
+1. View inventory  2. Add item  3. View cart  4. Checkout  0. Exit
+Choose: Thank you. Exiting billing system.

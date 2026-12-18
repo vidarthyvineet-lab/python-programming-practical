@@ -1,0 +1,36 @@
+FUNCTIONAL DATA PIPELINE & RECURSIVE TOOLKIT
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Enter n (0-30 recommended): Fibonacci: [0, 1, 1, 2, 3, 5, 8, 13]
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Enter a non-negative integer: 5! = 120
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Enter numbers separated by commas: Recursive sum: 60.0
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Enter sorted numbers separated by commas: Target value: Index: 3
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Welcome to the toolkit, Student!
+Good day, Vineet!
+Local scope: local variable exists only inside demonstrate_scope()
+Global operation_count: 114
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Enter numbers separated by commas: Cleaned (negative values removed): [10.0, 12.0, 15.0, 20.0]
+Even values: [10.0, 12.0, 20.0]
+Discounted values (10% off): [9.0, 10.8, 13.5, 18.0]
+Squared even values: [100.0, 144.0, 400.0]
+
+1. Recursive Fibonacci  2. Factorial  3. Recursive list sum
+4. Recursive binary search  5. Scope/arguments demo  6. Data pipeline  0. Exit
+Choose: Total operations executed: 114
+Exiting toolkit.
