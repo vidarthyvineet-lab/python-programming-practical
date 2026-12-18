@@ -1,0 +1,27 @@
+IMMUTABLE STUDENT GRADEBOOK ANALYTICS
+Number of students (press Enter for 4): 
+Student 1
+Roll number: Student name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+Student 2
+Roll number: Student name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+Student 3
+Roll number: Student name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+Student 4
+Roll number: Student name: Marks in subject 1 (0-100): Marks in subject 2 (0-100): Marks in subject 3 (0-100): Marks in subject 4 (0-100): 
+--- STUDENT RESULT ---
+Roll No     Name               Total    Percent   Grade
+-------------------------------------------------------
+RU001       Aarav              343.0     85.75%       B
+RU002       Diya               296.0     74.00%       C
+RU003       Kabir              381.0     95.25%       A
+RU004       Meera              245.0     61.25%       D
+
+--- CLASS ANALYTICS ---
+Class topper: Kabir (95.25%)
+Lowest scorer: Meera (61.25%)
+Subject-wise averages: S1=77.00, S2=78.50, S3=78.50, S4=82.25
+Students passing all subjects (minimum 40 each): 4/4
+Ranked tuple of names: ('Kabir', 'Aarav', 'Diya', 'Meera')
+
+Nested tuple data:
+(('RU001', 'Aarav', (86, 91, 78, 88)), ('RU002', 'Diya', (72, 68, 81, 75)), ('RU003', 'Kabir', (95, 93, 97, 96)), ('RU004', 'Meera', (55, 62, 58, 70)))

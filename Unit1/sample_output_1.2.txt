@@ -1,0 +1,24 @@
+TEXT FORENSICS & PASSWORD POLICY AUDITOR
+Press Enter to use the included sample paragraph/password.
+
+Enter a multi-word paragraph: Enter a candidate password: 
+--- TEXT REPORT ---
+Word count: 18
+Sentence count: 4
+Uppercase letters: 3
+Lowercase letters: 83
+Digits: 11
+Special symbols: 6
+Spaces: 15
+Palindrome words: Madam, radar
+Reversed words: madaM eht radar detceted 2 slangis nohtyP sekam txet sisylana lufesu tcatnoC teeniv elpmaxe moc ro llac 0123456789
+Masked preview: Madam, the radar detected 2 signals. Python makes text analysis useful! Contact vi****@example.com or call ******3210.
+
+--- PASSWORD POLICY REPORT ---
+[PASS] At least 10 characters
+[PASS] Contains uppercase and lowercase
+[PASS] Contains a digit
+[PASS] Contains a symbol
+[PASS] Contains no spaces
+Password strength: 5/5
+Assessment: Strong password
