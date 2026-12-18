@@ -1,0 +1,12 @@
+UNIVERSITY EMPLOYEE & PAYROLL REPORT
+ID      Employee          Department            Type                Monthly Salary
+----------------------------------------------------------------------------------
+E101    Aditi Sharma      Computer Science      FullTimeEmployee          58500.00
+E102    Rahul Verma       Mathematics           FullTimeEmployee          50700.00
+P201    Neha Singh        Library               PartTimeEmployee          23400.00
+P202    Karan Das         Sports                PartTimeEmployee          20000.00
+I301    Riya Gupta        Computer Science      Intern                    11400.00
+I302    Arjun Kumar       Administration        Intern                     9000.00
+----------------------------------------------------------------------------------
+Total monthly payroll expenditure: Rs. 173000.00
+Payroll report saved to: payroll_report.csv

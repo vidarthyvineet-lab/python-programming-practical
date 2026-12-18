@@ -1,0 +1,21 @@
+MULTI-ACCOUNT BANKING APPLICATION
+
+1. Create account  2. List accounts  3. Deposit  4. Withdraw
+5. Transfer  6. Transaction history  7. Update interest rate  8. Apply interest  0. Exit
+Choose: 10000001 | Vineet | Balance: Rs. 5000.00
+10000002 | Aarav | Balance: Rs. 2500.00
+Total accounts: 2
+
+1. Create account  2. List accounts  3. Deposit  4. Withdraw
+5. Transfer  6. Transaction history  7. Update interest rate  8. Apply interest  0. Exit
+Choose: From account: To account: Transfer amount: Transfer successful.
+
+1. Create account  2. List accounts  3. Deposit  4. Withdraw
+5. Transfer  6. Transaction history  7. Update interest rate  8. Apply interest  0. Exit
+Choose: Account number: Account opened with Rs. 5000.00
+Withdrawal: -Rs. 500.00
+Transfer to 10000002: Rs. 500.00
+
+1. Create account  2. List accounts  3. Deposit  4. Withdraw
+5. Transfer  6. Transaction history  7. Update interest rate  8. Apply interest  0. Exit
+Choose: Thank you for using the banking application.
