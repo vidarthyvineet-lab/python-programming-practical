@@ -1,0 +1,42 @@
+NUMPY NUMERICAL WEATHER / SALES MATRIX ANALYZER
+1D array shape: (120,)
+30-day matrix shape: (30, 4)
+Weekly view shape: (3, 10, 4)
+
+First 5 days (raw matrix):
+ [[426. 336. 297. 461.]
+ [127. 421. 495.  nan]
+ [405. 214. 266. 406.]
+ [307. 164. 106. 178.]
+ [477. 289. 211. 454.]]
+
+Daily row-wise totals (first 10): [1520. 1043. 1291.  755. 1431. 1456.  949. 1412. 1381. 1692.]
+Daily row-wise means (first 10): [380.   347.67 322.75 188.75 357.75 364.   237.25 353.   345.25 423.  ]
+Daily row-wise standard deviation (first 10): [ 66.15 158.93  84.77  73.41 111.52 113.56 134.9  130.83  36.78  85.89]
+Maximum-value store index for each day (first 10, 0-based): [3 2 3 0 0 1 0 1 0 1]
+Store-wise totals: [9792. 9259. 8514. 9050.]
+Store-wise means: [326.4  308.63 293.59 323.21]
+Store-wise standard deviation: [113.66 124.43 127.12 119.75]
+Maximum-value day index for each store (0-based): [23 13  1 20]
+
+Week 2, Store 3 values: [420.  nan 132. 255. 175. 228. 217. 212. 157. 252.]
+Days 5-9, all stores:
+ [[477. 289. 211. 454.]
+ [170. 455. 429. 402.]
+ [445. 268. 107. 129.]
+ [302. 481. 467. 162.]
+ [405. 308. 344. 324.]]
+
+90th percentile: 469.80
+Outlier values above 90th percentile: [495. 477. 481. 486. 499. 473. 471. 473. 500. 487. 499. 488.]
+NUMPY MATRIX ANALYSIS SUMMARY
+Matrix shape: (30, 4)
+Weekly view shape: (3, 10, 4)
+Column medians used for missing values: [332.5, 310.0, 266.0, 331.0]
+Values after replacing invalid entries: 0 missing values
+90th percentile: 469.80
+Outlier count: 12
+Store totals: [9792.0, 9259.0, 8514.0, 9050.0]
+Example percentage shares (first day): [4.35, 3.63, 3.49, 5.09]
+Example 5% tax-adjusted values (first day): [447.3, 352.8, 311.85, 484.05]
+Saved store_daily_values.csv, weekly_view.npy and numpy_summary.txt

@@ -1,0 +1,21 @@
+SERVER LOG ANALYSIS REPORT
+===================================
+Source file: server.log
+Total lines: 24
+Total words: 115
+Total characters: 1303
+
+Severity counts:
+INFO: 16
+WARNING: 4
+ERROR: 4
+
+Top 5 frequent words:
+1. completed: 6
+2. started: 4
+3. database: 4
+4. service: 4
+5. server: 3
+
+Report written to report.txt
+Execution timestamp appended to audit.txt

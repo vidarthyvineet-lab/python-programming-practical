@@ -1,0 +1,10 @@
+NUMPY MATRIX ANALYSIS SUMMARY
+Matrix shape: (30, 4)
+Weekly view shape: (3, 10, 4)
+Column medians used for missing values: [332.5, 310.0, 266.0, 331.0]
+Values after replacing invalid entries: 0 missing values
+90th percentile: 469.80
+Outlier count: 12
+Store totals: [9792.0, 9259.0, 8514.0, 9050.0]
+Example percentage shares (first day): [4.35, 3.63, 3.49, 5.09]
+Example 5% tax-adjusted values (first day): [447.3, 352.8, 311.85, 484.05]
