@@ -1,0 +1,7 @@
+MULTI-CHART STUDENT PERFORMANCE REPORT
+Number of students: 20
+Subject averages: {'Python': 72.95, 'Mathematics': 74.0, 'Statistics': 75.45, 'DBMS': 78.6, 'Communication': 73.1}
+Grade counts: {'A': 0, 'B': 5, 'C': 9, 'D': 6, 'F': 0}
+Class average percentage: 74.82%
+Top student: Dev
+Charts saved: subject_average_bar_chart.png, grade_distribution_pie_chart.png, percentage_histogram.png

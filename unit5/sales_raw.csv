@@ -1,0 +1,18 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price
+O1001,2026-11-01,North,Electronics,Mouse,3.0,450.0
+O1002,2026-11-02,South,Stationery,Notebook,10.0,55.0
+O1003,2026-11-03,East,Electronics,Keyboard,2.0,900.0
+O1004,2026-11-04,West,Home,Lamp,4.0,650.0
+O1005,2026-11-05,North,Stationery,Pen Pack,8.0,40.0
+O1006,2026-11-06,South,Electronics,USB Drive,5.0,520.0
+O1007,2026-11-07,East,Home,Bottle,6.0,180.0
+O1008,2026-11-08,West,Electronics,Headphones,2.0,
+O1009,2026-11-09,North,Home,Desk Organizer,,320.0
+O1010,2026-11-10,South,,Notebook,12.0,55.0
+O1011,2026-11-11,,Electronics,Webcam,3.0,1250.0
+O1012,2026-11-12,East,Stationery,Marker Set,7.0,95.0
+O1013,2026-11-13,West,Home,Table Clock,2.0,780.0
+O1014,2026-11-14,North,Electronics,Speaker,4.0,1100.0
+O1015,2026-11-15,South,Stationery,File Folder,9.0,35.0
+O1002,2026-11-02,South,Stationery,Notebook,10.0,55.0
+O1007,2026-11-07,East,Home,Bottle,6.0,180.0

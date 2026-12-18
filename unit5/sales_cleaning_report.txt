@@ -1,0 +1,49 @@
+END-TO-END SALES DATA CLEANING & AGGREGATION
+Rows before cleaning: 17
+Duplicate rows removed: 2
+Rows after cleaning: 15
+Missing values remaining: 0
+
+High-value orders selected with loc (Total_Sales >= Rs. 1000):
+Order_ID Region  Total_Sales
+   O1001  North       1350.0
+   O1003   East       1800.0
+   O1004   West       2600.0
+   O1006  South       2600.0
+   O1007   East       1080.0
+   O1009  North       1440.0
+   O1011  North       3750.0
+   O1013   West       1560.0
+   O1014  North       4400.0
+
+First three rows selected with iloc:
+Order_ID       Date Region    Category  Product
+   O1001 2026-11-01  North Electronics    Mouse
+   O1002 2026-11-02  South  Stationery Notebook
+   O1003 2026-11-03   East Electronics Keyboard
+
+Region summary (groupby + agg):
+        Total_Sales_Sum  Average_Order_Value  Order_Count
+Region                                                   
+East             3545.0              1181.67            3
+North           11260.0              2252.00            5
+South            4125.0              1031.25            4
+West             4930.0              1643.33            3
+
+Category summary (groupby + agg):
+             Total_Sales_Sum  Average_Order_Value  Order_Count
+Category                                                      
+Electronics          15330.0               2190.0            7
+Home                  6680.0               1670.0            4
+Stationery            1850.0                462.5            4
+
+describe() statistics:
+       Units_Sold  Unit_Price  Total_Sales
+count       15.00       15.00        15.00
+mean         5.40      454.33      1590.67
+std          3.16      404.52      1244.99
+min          2.00       35.00       315.00
+25%          3.00       75.00       662.50
+50%          4.00      385.00      1350.00
+75%          7.50      715.00      2200.00
+max         12.00     1250.00      4400.00
